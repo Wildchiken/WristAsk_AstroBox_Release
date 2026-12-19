@@ -3,7 +3,7 @@
     "id": "io.github.wildchiken.wristask",
     "restype": "quick_app",
     "name": "腕问",
-    "description": "抬腕问 AI，回答一个字一个字蹦出来。\n\n- 手环上直接打字问，不用掏手机\n- 答完给三句追问，点一下接着聊\n- 难题开「深度思考」\n- 手机不在身边也能先问，连上自动补答\n- 用你自己的 Key：DeepSeek、通义、Kimi、智谱，或 OpenAI / Anthropic / Gemini 格式\n\n需要装免费插件「腕问」，在里面粘贴 Key。问题只发给你填的模型服务。",
+    "description": "抬腕问 AI，回答一个字一个字蹦出来。\n\n- 手环上直接打字问，不用掏手机\n- 答完给三句追问，点一下接着聊\n- 难题开「深度思考」\n- 手机不在身边也能先问，连上自动补答\n\n三步开始：\n1. 手机 AstroBox 装免费插件「腕问」\n2. 在插件里选一家 AI：DeepSeek、通义、Kimi、智谱，点「去申请」拿 Key\n3. 粘贴进去，手环上就能问了\n\n腕问本身免费，没有激活码。Key 是你自己 AI 账号的密钥，问题只发给你选的那家。",
     "preview": [
       "media/preview1.png",
       "media/preview2.png",
@@ -30,10 +30,14 @@
   ],
   "downloads": {
     "xmrw5": {
-      "version": "0.9.0",
-      "file_name": "downloads/io.github.wildchiken.wristask.release.0.9.0.rpk",
-      "versionCode": 17,
+      "version": "0.9.1",
+      "file_name": "downloads/io.github.wildchiken.wristask.release.0.9.1.rpk",
+      "versionCode": 18,
       "updatelogs": [
+        {
+          "version": "0.9.1",
+          "content": "新增 Xiaomi Watch S4 / S5。第一次打开有了上手引导。"
+        },
         {
           "version": "0.9.0",
           "content": "首次上架。"
@@ -41,10 +45,14 @@
       ]
     },
     "xmrw6": {
-      "version": "0.9.0",
-      "file_name": "downloads/io.github.wildchiken.wristask.release.0.9.0.rpk",
-      "versionCode": 17,
+      "version": "0.9.1",
+      "file_name": "downloads/io.github.wildchiken.wristask.release.0.9.1.rpk",
+      "versionCode": 18,
       "updatelogs": [
+        {
+          "version": "0.9.1",
+          "content": "新增 Xiaomi Watch S4 / S5。第一次打开有了上手引导。"
+        },
         {
           "version": "0.9.0",
           "content": "首次上架。"
@@ -52,10 +60,14 @@
       ]
     },
     "xmb10": {
-      "version": "0.9.0",
-      "file_name": "downloads/io.github.wildchiken.wristask.release.0.9.0.rpk",
-      "versionCode": 17,
+      "version": "0.9.1",
+      "file_name": "downloads/io.github.wildchiken.wristask.release.0.9.1.rpk",
+      "versionCode": 18,
       "updatelogs": [
+        {
+          "version": "0.9.1",
+          "content": "新增 Xiaomi Watch S4 / S5。第一次打开有了上手引导。"
+        },
         {
           "version": "0.9.0",
           "content": "首次上架。"
@@ -63,10 +75,14 @@
       ]
     },
     "xmb10nfc": {
-      "version": "0.9.0",
-      "file_name": "downloads/io.github.wildchiken.wristask.release.0.9.0.rpk",
-      "versionCode": 17,
+      "version": "0.9.1",
+      "file_name": "downloads/io.github.wildchiken.wristask.release.0.9.1.rpk",
+      "versionCode": 18,
       "updatelogs": [
+        {
+          "version": "0.9.1",
+          "content": "新增 Xiaomi Watch S4 / S5。第一次打开有了上手引导。"
+        },
         {
           "version": "0.9.0",
           "content": "首次上架。"
@@ -74,10 +90,14 @@
       ]
     },
     "xmb10p": {
-      "version": "0.9.0",
-      "file_name": "downloads/io.github.wildchiken.wristask.release.0.9.0.rpk",
-      "versionCode": 17,
+      "version": "0.9.1",
+      "file_name": "downloads/io.github.wildchiken.wristask.release.0.9.1.rpk",
+      "versionCode": 18,
       "updatelogs": [
+        {
+          "version": "0.9.1",
+          "content": "新增 Xiaomi Watch S4 / S5。第一次打开有了上手引导。"
+        },
         {
           "version": "0.9.0",
           "content": "首次上架。"
@@ -85,10 +105,14 @@
       ]
     },
     "xmb11": {
-      "version": "0.9.0",
-      "file_name": "downloads/io.github.wildchiken.wristask.release.0.9.0.rpk",
-      "versionCode": 17,
+      "version": "0.9.1",
+      "file_name": "downloads/io.github.wildchiken.wristask.release.0.9.1.rpk",
+      "versionCode": 18,
       "updatelogs": [
+        {
+          "version": "0.9.1",
+          "content": "新增 Xiaomi Watch S4 / S5。第一次打开有了上手引导。"
+        },
         {
           "version": "0.9.0",
           "content": "首次上架。"
@@ -96,10 +120,14 @@
       ]
     },
     "xmb11nfc": {
-      "version": "0.9.0",
-      "file_name": "downloads/io.github.wildchiken.wristask.release.0.9.0.rpk",
-      "versionCode": 17,
+      "version": "0.9.1",
+      "file_name": "downloads/io.github.wildchiken.wristask.release.0.9.1.rpk",
+      "versionCode": 18,
       "updatelogs": [
+        {
+          "version": "0.9.1",
+          "content": "新增 Xiaomi Watch S4 / S5。第一次打开有了上手引导。"
+        },
         {
           "version": "0.9.0",
           "content": "首次上架。"
@@ -107,10 +135,14 @@
       ]
     },
     "xmb9": {
-      "version": "0.9.0",
-      "file_name": "downloads/io.github.wildchiken.wristask.release.0.9.0.rpk",
-      "versionCode": 17,
+      "version": "0.9.1",
+      "file_name": "downloads/io.github.wildchiken.wristask.release.0.9.1.rpk",
+      "versionCode": 18,
       "updatelogs": [
+        {
+          "version": "0.9.1",
+          "content": "新增 Xiaomi Watch S4 / S5。第一次打开有了上手引导。"
+        },
         {
           "version": "0.9.0",
           "content": "首次上架。"
@@ -118,13 +150,72 @@
       ]
     },
     "xmb9p": {
-      "version": "0.9.0",
-      "file_name": "downloads/io.github.wildchiken.wristask.release.0.9.0.rpk",
-      "versionCode": 17,
+      "version": "0.9.1",
+      "file_name": "downloads/io.github.wildchiken.wristask.release.0.9.1.rpk",
+      "versionCode": 18,
       "updatelogs": [
+        {
+          "version": "0.9.1",
+          "content": "新增 Xiaomi Watch S4 / S5。第一次打开有了上手引导。"
+        },
         {
           "version": "0.9.0",
           "content": "首次上架。"
+        }
+      ]
+    },
+    "xmws5": {
+      "version": "0.9.1",
+      "file_name": "downloads/io.github.wildchiken.wristask.release.0.9.1.rpk",
+      "versionCode": 18,
+      "updatelogs": [
+        {
+          "version": "0.9.1",
+          "content": "新增 Xiaomi Watch S4 / S5。第一次打开有了上手引导。"
+        }
+      ]
+    },
+    "xmws541": {
+      "version": "0.9.1",
+      "file_name": "downloads/io.github.wildchiken.wristask.release.0.9.1.rpk",
+      "versionCode": 18,
+      "updatelogs": [
+        {
+          "version": "0.9.1",
+          "content": "新增 Xiaomi Watch S4 / S5。第一次打开有了上手引导。"
+        }
+      ]
+    },
+    "xmws4": {
+      "version": "0.9.1",
+      "file_name": "downloads/io.github.wildchiken.wristask.release.0.9.1.rpk",
+      "versionCode": 18,
+      "updatelogs": [
+        {
+          "version": "0.9.1",
+          "content": "新增 Xiaomi Watch S4 / S5。第一次打开有了上手引导。"
+        }
+      ]
+    },
+    "xmws441": {
+      "version": "0.9.1",
+      "file_name": "downloads/io.github.wildchiken.wristask.release.0.9.1.rpk",
+      "versionCode": 18,
+      "updatelogs": [
+        {
+          "version": "0.9.1",
+          "content": "新增 Xiaomi Watch S4 / S5。第一次打开有了上手引导。"
+        }
+      ]
+    },
+    "xmws4xring": {
+      "version": "0.9.1",
+      "file_name": "downloads/io.github.wildchiken.wristask.release.0.9.1.rpk",
+      "versionCode": 18,
+      "updatelogs": [
+        {
+          "version": "0.9.1",
+          "content": "新增 Xiaomi Watch S4 / S5。第一次打开有了上手引导。"
         }
       ]
     }
